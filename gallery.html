@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gallery | Gilly's Haven Event Gardens</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">Gilly's Haven</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Services</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="contact.html#book" class="btn-nav">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content" data-animate="fade-up">
+      <span class="section-eyebrow">Photo &amp; Video</span>
+      <h1>Our Gallery</h1>
+      <p>A glimpse into the magic we create at Community 18, Spintex.</p>
+    </div>
+  </section>
+
+  <!-- FILTER TABS -->
+  <section class="section">
+    <div class="container">
+      <div class="gallery-filters" data-animate="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="weddings">Weddings</button>
+        <button class="filter-btn" data-filter="birthdays">Birthdays</button>
+        <button class="filter-btn" data-filter="corporate">Corporate</button>
+        <button class="filter-btn" data-filter="garden">The Garden</button>
+        <button class="filter-btn" data-filter="funfair">Fun Fairs</button>
+      </div>
+
+      <!-- PHOTO GRID -->
+      <div class="gallery-grid" id="galleryGrid">
+
+        <div class="gallery-item" data-category="garden" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph garden">🌿</div>
+          <div class="gallery-overlay">
+            <span>Lush Garden Grounds</span>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="weddings" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph weddings">💍</div>
+          <div class="gallery-overlay"><span>Wedding Ceremony Setup</span></div>
+        </div>
+
+        <div class="gallery-item" data-category="birthdays" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph birthdays">🎂</div>
+          <div class="gallery-overlay"><span>Birthday Celebration</span></div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide" data-category="garden" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph garden2">🌳</div>
+          <div class="gallery-overlay"><span>Garden Evening View</span></div>
+        </div>
+
+        <div class="gallery-item" data-category="funfair" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph funfair">🎡</div>
+          <div class="gallery-overlay"><span>Fun Fair Setup</span></div>
+        </div>
+
+        <div class="gallery-item" data-category="corporate" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph corporate">🏢</div>
+          <div class="gallery-overlay"><span>Corporate Team Day</span></div>
+        </div>
+
+        <div class="gallery-item" data-category="weddings" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph weddings2">🌸</div>
+          <div class="gallery-overlay"><span>Wedding Reception Decor</span></div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall" data-category="birthdays" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph birthdays2">🎈</div>
+          <div class="gallery-overlay"><span>Kids Birthday Party</span></div>
+        </div>
+
+        <div class="gallery-item" data-category="garden" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph playground">🛝</div>
+          <div class="gallery-overlay"><span>Children's Playground</span></div>
+        </div>
+
+        <div class="gallery-item" data-category="funfair" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph bouncy">🎠</div>
+          <div class="gallery-overlay"><span>Bouncy Castle Fun</span></div>
+        </div>
+
+        <div class="gallery-item" data-category="corporate" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph corp2">🤝</div>
+          <div class="gallery-overlay"><span>Staff Appreciation Day</span></div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide" data-category="weddings" data-animate="fade-up">
+          <div class="gallery-img-wrap img-placeholder gallery-ph wedding3">💒</div>
+          <div class="gallery-overlay"><span>Garden Wedding Panorama</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section class="section bg-light">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-eyebrow">Watch</span>
+        <h2>Gilly's Haven in Motion</h2>
+        <p>See the garden come alive for real events. Replace these placeholders with your actual video embeds.</p>
+      </div>
+      <div class="video-grid" data-animate="fade-up">
+
+        <div class="video-card">
+          <div class="video-placeholder">
+            <!-- Replace src with your actual YouTube embed URL -->
+            <!-- Example: <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" ...></iframe> -->
+            <div class="video-placeholder-inner">
+              <div class="play-btn">▶</div>
+              <p>Event Highlight Reel<br><small>Replace with YouTube / Facebook embed</small></p>
+            </div>
+          </div>
+          <h3>Venue Highlights</h3>
+          <p>A walk through our garden and event spaces.</p>
+        </div>
+
+        <div class="video-card">
+          <div class="video-placeholder">
+            <div class="video-placeholder-inner">
+              <div class="play-btn">▶</div>
+              <p>Wedding Showcase<br><small>Replace with YouTube / Facebook embed</small></p>
+            </div>
+          </div>
+          <h3>Wedding Showcase</h3>
+          <p>Beautiful ceremonies and receptions at the garden.</p>
+        </div>
+
+        <div class="video-card">
+          <div class="video-placeholder">
+            <div class="video-placeholder-inner">
+              <div class="play-btn">▶</div>
+              <p>Birthday Reel<br><small>Replace with YouTube / Facebook embed</small></p>
+            </div>
+          </div>
+          <h3>Birthday Parties</h3>
+          <p>Kids and adults celebrating in style.</p>
+        </div>
+
+      </div>
+
+      <!-- Facebook video embed note -->
+      <div class="embed-note" data-animate="fade-up">
+        <p>📸 Follow us on <a href="https://www.facebook.com/gillyshaven/" target="_blank" rel="noopener"><strong>Facebook @gillyshaven</strong></a> for more videos and event photos!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX OVERLAY -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+    <button class="lightbox-prev" id="lightboxPrev">&#8592;</button>
+    <button class="lightbox-next" id="lightboxNext">&#8594;</button>
+  </div>
+
+  <!-- BOOKING CTA -->
+  <section class="cta-band section">
+    <div class="container cta-inner" data-animate="fade-up">
+      <h2>Love What You See?</h2>
+      <p>Book the garden for your next event — dates fill up fast!</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/233269338464?text=Hello%20Gilly%27s%20Haven%2C%20I%20saw%20your%20gallery%20and%20would%20like%20to%20book%20an%20event." class="btn-whatsapp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Chat on WhatsApp
+        </a>
+        <a href="tel:+233269338464" class="btn-call">📞 +233 26 933 8464</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Gilly's Haven</span>
+        <p>A plush outdoor event garden for weddings, parties and all types of events.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Get In Touch</h4>
+        <p>📍 Community 18, Spintex Road, Accra</p>
+        <p>📞 <a href="tel:+233269338464">+233 26 933 8464</a></p>
+        <p>✉️ <a href="mailto:gillyshaven59@gmail.com">gillyshaven59@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Gilly's Haven Event Gardens. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
